@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>نور</title>
+    <meta name="theme-color" content="#4c3423" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="17-icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="نور" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <style>
+      html,
+      body {
+        margin: 0;
+      }
+    </style>
+    <style>
+      /*CSS*/
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      /*JS*/
+      mount(document.getElementById("app"));
+    </script>
+    <script>
+      if ("serviceWorker" in navigator)
+        addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    </script>
+  </body>
+</html>
